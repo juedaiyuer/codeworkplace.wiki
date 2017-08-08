@@ -2,6 +2,7 @@
 
 [wiki说明代码库](https://github.com/juedaiyuer/codeworkplace/tree/master/My_PHP/article_publish_system/article)
 
+数据库名称：myblog
 
 
 ## source ##
